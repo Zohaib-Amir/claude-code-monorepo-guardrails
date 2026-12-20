@@ -1,0 +1,13 @@
+{
+  "session_id": "sample-session",
+  "transcript_path": "$HOME\\.claude\\projects\\sample\\sample-session.jsonl",
+  "cwd": "$ROOT",
+  "permission_mode": "acceptEdits",
+  "hook_event_name": "PreToolUse",
+  "tool_name": "Write",
+  "tool_input": {
+    "file_path": "$ROOT\\packages\\contract\\src\\generated\\api.ts",
+    "content": "export interface Note {\n  id: string;\n}\n"
+  },
+  "tool_use_id": "toolu_sample_02"
+}

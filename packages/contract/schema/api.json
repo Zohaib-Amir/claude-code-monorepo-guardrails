@@ -1,0 +1,14 @@
+{
+  "Note": {
+    "id": "string",
+    "title": "string",
+    "done": "boolean",
+    "createdAt": "string"
+  },
+  "CreateNoteRequest": {
+    "title": "string"
+  },
+  "ListNotesResponse": {
+    "notes": "Note[]"
+  }
+}

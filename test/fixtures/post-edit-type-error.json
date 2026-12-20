@@ -1,0 +1,19 @@
+{
+  "session_id": "sample-session",
+  "transcript_path": "$HOME/.claude/projects/sample/sample-session.jsonl",
+  "cwd": "$ROOT",
+  "permission_mode": "default",
+  "hook_event_name": "PostToolUse",
+  "tool_name": "Edit",
+  "tool_input": {
+    "file_path": "$ROOT/services/api/src/notes.ts",
+    "old_string": "createdAt: new Date().toISOString(),",
+    "new_string": "createdAt: Date.now(),",
+    "replace_all": false
+  },
+  "tool_response": {
+    "filePath": "$ROOT/services/api/src/notes.ts"
+  },
+  "tool_use_id": "toolu_sample_05",
+  "duration_ms": 9
+}

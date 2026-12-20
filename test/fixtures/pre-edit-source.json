@@ -1,0 +1,15 @@
+{
+  "session_id": "sample-session",
+  "transcript_path": "$HOME/.claude/projects/sample/sample-session.jsonl",
+  "cwd": "$ROOT",
+  "permission_mode": "default",
+  "hook_event_name": "PreToolUse",
+  "tool_name": "Edit",
+  "tool_input": {
+    "file_path": "$ROOT/apps/web/src/NoteList.tsx",
+    "old_string": "No notes yet.",
+    "new_string": "Nothing here yet.",
+    "replace_all": false
+  },
+  "tool_use_id": "toolu_sample_03"
+}
